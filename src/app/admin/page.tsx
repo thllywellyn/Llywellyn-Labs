@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { useSession } from 'next-auth/react'
+import { formatDateTime } from '@/lib/utils'
 
 interface Stats {
   totalUsers: number
@@ -14,6 +15,7 @@ interface RecentActivity {
   id: string
   type: 'USER_JOINED' | 'PROJECT_CREATED' | 'MESSAGE_SENT'
   description: string
+  profileImage?: string
   timestamp: string
 }
 
@@ -114,13 +116,21 @@ export default function AdminDashboard() {
             {recentActivity.map((activity) => (
               <div key={activity.id} className="activity-item">
                 <div className="activity-icon">
-                  {activity.type === 'USER_JOINED' && <i className="fas fa-user-plus"></i>}
-                  {activity.type === 'PROJECT_CREATED' && <i className="fas fa-folder-plus"></i>}
-                  {activity.type === 'MESSAGE_SENT' && <i className="fas fa-paper-plane"></i>}
+                  {activity.type === 'USER_JOINED' ? (
+                    activity.profileImage ? (
+                      <img src={activity.profileImage} alt="Profile" className="profile-avatar" />
+                    ) : (
+                      <i className="fas fa-user-plus"></i>
+                    )
+                  ) : activity.type === 'PROJECT_CREATED' ? (
+                    <i className="fas fa-folder-plus"></i>
+                  ) : (
+                    <i className="fas fa-paper-plane"></i>
+                  )}
                 </div>
                 <div className="activity-content">
                   <p>{activity.description}</p>
-                  <span className="activity-time">{activity.timestamp}</span>
+                  <span className="activity-time">{formatDateTime(activity.timestamp)}</span>
                 </div>
               </div>
             ))}

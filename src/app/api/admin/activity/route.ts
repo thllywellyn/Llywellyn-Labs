@@ -22,6 +22,7 @@ export async function GET() {
       select: {
         id: true,
         name: true,
+        profileImage: true,
         createdAt: true
       }
     })
@@ -48,6 +49,7 @@ export async function GET() {
         id: user.id,
         type: 'USER_JOINED' as const,
         description: `${user.name} joined the platform`,
+        profileImage: user.profileImage,
         timestamp: user.createdAt.toISOString()
       })),
       ...recentProjects.map(project => ({

@@ -27,3 +27,19 @@ export function formatDate(date: string | Date, locale: string = 'en-US'): strin
     return 'Invalid date';
   }
 }
+
+export function formatDateTime(date: string | Date, locale: string = 'en-US'): string {
+  try {
+    const d = typeof date === 'string' ? new Date(date) : date;
+    return d.toLocaleDateString(locale, {
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true
+    });
+  } catch {
+    return 'Invalid date';
+  }
+}
