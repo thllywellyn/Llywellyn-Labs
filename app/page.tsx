@@ -17,7 +17,7 @@ export default function Home() {
       <main id="top">
         <section className="hero section-shell">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="eyebrow-dot"></span> Freelance digital studio · Imphal, India</p>
+            <p className="eyebrow"><span className="eyebrow-dot"></span> Freelance digital studio · India</p>
             <h1>Make your<br /><em>next move</em><br />look good.</h1>
             <p className="hero-lede">Llywellyn Labs helps small businesses and bold ideas show up clearly online — from first click to final frame.</p>
             <div className="hero-actions">
@@ -97,14 +97,14 @@ export default function Home() {
             <p className="eyebrow">04 / Your next move</p>
             <h2>Have an idea?<br /><em>Let&apos;s make it real.</em></h2>
             <a className="button button-light" href="mailto:contact@lsanalab.xyz?subject=Project%20enquiry">contact@lsanalab.xyz <span>↗</span></a>
-            <p className="contact-meta">Imphal, India</p>
+            <p className="contact-meta">India</p>
           </div>
         </section>
       </main>
 
       <footer className="site-footer section-shell">
         <div className="footer-main">
-          <span>© 2026 Llywellyn Labs</span><span>Digital services, clearly done.</span>
+          <span>© 2026 Llywellyn Labs</span><span>Create. Explore. Expand. Conquer.</span>
           <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
         <div className="footer-legal">

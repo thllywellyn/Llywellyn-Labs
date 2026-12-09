@@ -40,9 +40,9 @@ export default function TermsPage() {
           </section>
           <section>
             <h2>Terms &amp; Conditions / Terms of Use</h2>
-            <p>This document is an electronic record under the Information Technology Act, 2000 and related rules and requires no physical or digital signatures. It is published for the Website <a href="https://lsanalab.xyz/">https://lsanalab.xyz/</a> and related platforms. The Platform is owned by Llywellyn Labs and registered at Imphal, Manipur.</p>
+            <p>This document is an electronic record under the Information Technology Act, 2000 and related rules and requires no physical or digital signatures. It is published for the Website <a href="https://lsanalab.xyz/">https://lsanalab.xyz/</a> and related platforms. The Platform is owned by Llywellyn Labs and registered at India.</p>
             <p>Use of the Platform means you agree to these Terms. You must provide accurate information, use the Platform lawfully, pay applicable charges, and accept responsibility for your activity. Platform content is proprietary; unauthorised use may lead to legal action. We make no warranty regarding the accuracy or suitability of content, and use of services is at your own risk. Third-party links are governed by their own terms.</p>
-            <p>Transactions may create legally binding agreements. You agree to indemnify Llywellyn Labs from claims arising from your actions. Liability is capped at ₹100 or the amount paid, whichever is applicable. We are not liable for force majeure events. These Terms are governed by Indian law and disputes are subject to the courts in Imphal, Manipur.</p>
+            <p>Transactions may create legally binding agreements. You agree to indemnify Llywellyn Labs from claims arising from your actions. Liability is capped at ₹100 or the amount paid, whichever is applicable. We are not liable for force majeure events. These Terms are governed by Indian law and disputes are subject to the courts in India.</p>
           </section>
           <section>
             <h2>Refund Policy</h2>
@@ -51,7 +51,7 @@ export default function TermsPage() {
           </section>
           <section>
             <h2>Contact Us</h2>
-            <p><strong>LLYWELLYN SANA THAOROIJAM</strong><br />Email: <a href="mailto:contact@lsanalab.xyz">contact@lsanalab.xyz</a><br />Phone: +91-9774226815<br />Address: Imphal, Manipur, 795001, India</p>
+            <p><strong>LLYWELLYN SANA THAOROIJAM</strong><br />Email: <a href="mailto:contact@lsanalab.xyz">contact@lsanalab.xyz</a><br />Phone: +91-9774226815<br />Address: India, 795001, India</p>
           </section>
           <section className="client-terms">
             <h2>Project Client Terms</h2>
@@ -75,7 +75,7 @@ export default function TermsPage() {
       </main>
       <footer className="site-footer wrap">
         <div className="footer-main">
-          <span>© 2026 Llywellyn Labs</span><span>Digital services, clearly done.</span>
+          <span>© 2026 Llywellyn Labs</span><span>Create. Explore. Expand. Conquer.</span>
           <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
         <div className="footer-legal"><Link href="/terms">Terms &amp; Conditions</Link><a href="#top">Back to top ↑</a></div>
