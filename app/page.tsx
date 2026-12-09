@@ -10,7 +10,7 @@ export default function Home() {
         </a>
         <nav className="nav" aria-label="Primary navigation">
           <a href="#services">Services</a>
-          <a className="nav-cta" href="mailto:contact@lsanalab.xyz">Start a project <span>↗</span></a>
+          <a className="nav-cta" href="mailto:contact@lsanalab.xyz">Start a project <span><i className="bx bx-link-external icon-arrow" aria-hidden="true" /></span></a>
         </nav>
       </header>
 
@@ -21,8 +21,8 @@ export default function Home() {
             <h1>Make your<br /><em>next move</em><br />look good.</h1>
             <p className="hero-lede">Llywellyn Labs helps small businesses and bold ideas show up clearly online — from first click to final frame.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="mailto:contact@lsanalab.xyz?subject=Project%20enquiry">Let&apos;s work together <span>↗</span></a>
-              <a className="text-link" href="#services">Explore services <span>↓</span></a>
+              <a className="button button-primary" href="mailto:contact@lsanalab.xyz?subject=Project%20enquiry">Let&apos;s work together <span><i className="bx bx-link-external icon-arrow" aria-hidden="true" /></span></a>
+              <a className="text-link" href="#services">Explore services <span><i className="bx bx-down-arrow-alt icon-arrow" aria-hidden="true" /></span></a>
             </div>
           </div>
           <div className="hero-art" aria-hidden="true">
@@ -94,9 +94,10 @@ export default function Home() {
 
         <section className="contact section-shell">
           <div className="contact-card">
+            <i className="contact-arrow bx bx-link-external" aria-hidden="true" />
             <p className="eyebrow">04 / Your next move</p>
             <h2>Have an idea?<br /><em>Let&apos;s make it real.</em></h2>
-            <a className="button button-light" href="mailto:contact@lsanalab.xyz?subject=Project%20enquiry">contact@lsanalab.xyz <span>↗</span></a>
+            <a className="button button-light" href="mailto:contact@lsanalab.xyz?subject=Project%20enquiry">contact@lsanalab.xyz <span><i className="bx bx-link-external icon-arrow" aria-hidden="true" /></span></a>
             <p className="contact-meta">India</p>
           </div>
         </section>
@@ -105,11 +106,11 @@ export default function Home() {
       <footer className="site-footer section-shell">
         <div className="footer-main">
           <span>© 2026 Llywellyn Labs</span><span>Create. Explore. Expand. Conquer.</span>
-          <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram <i className="bx bx-link-external icon-arrow" aria-hidden="true" /></a>
         </div>
         <div className="footer-legal">
           <Link href="/terms">Terms &amp; Conditions</Link>
-          <a href="#top">Back to top ↑</a>
+          <a href="#top">Back to top <i className="bx bx-up-arrow-alt icon-arrow" aria-hidden="true" /></a>
         </div>
       </footer>
       <HomeEffects />

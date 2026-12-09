@@ -10,7 +10,7 @@ export default function TermsPage() {
     <div className="terms-page">
       <header className="topbar wrap">
         <Link href="/" aria-label="Llywellyn Labs home"><img src="/logo.png" alt="Llywellyn Labs" /></Link>
-        <Link className="back" href="/">Back to home ↗</Link>
+        <Link className="back" href="/">Back to home <i className="bx bx-link-external icon-arrow" aria-hidden="true" /></Link>
       </header>
       <main>
         <section className="legal-hero">
@@ -76,9 +76,9 @@ export default function TermsPage() {
       <footer className="site-footer wrap">
         <div className="footer-main">
           <span>© 2026 Llywellyn Labs</span><span>Create. Explore. Expand. Conquer.</span>
-          <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a className="social-link" href="https://www.instagram.com/thllywellyn/" target="_blank" rel="noopener noreferrer">Instagram <i className="bx bx-link-external icon-arrow" aria-hidden="true" /></a>
         </div>
-        <div className="footer-legal"><Link href="/terms">Terms &amp; Conditions</Link><a href="#top">Back to top ↑</a></div>
+        <div className="footer-legal"><Link href="/terms">Terms &amp; Conditions</Link><a href="#top">Back to top <i className="bx bx-up-arrow-alt icon-arrow" aria-hidden="true" /></a></div>
       </footer>
     </div>
   );
