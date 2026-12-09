@@ -9,7 +9,7 @@ export default function TermsPage() {
   return (
     <div className="terms-page">
       <header className="topbar wrap">
-        <Link href="/" aria-label="Llywellyn Labs home"><img src="/assets/ll-white.png" alt="Llywellyn Labs" /></Link>
+        <Link href="/" aria-label="Llywellyn Labs home"><img src="/logo.png" alt="Llywellyn Labs" /></Link>
         <Link className="back" href="/">Back to home ↗</Link>
       </header>
       <main>

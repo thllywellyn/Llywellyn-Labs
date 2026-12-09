@@ -6,7 +6,7 @@ export default function Home() {
     <>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Llywellyn Labs home">
-          <img src="/assets/ll-white.png" alt="Llywellyn Labs" />
+          <img src="/logo.png" alt="Llywellyn Labs" />
         </a>
         <nav className="nav" aria-label="Primary navigation">
           <a href="#services">Services</a>
@@ -30,7 +30,7 @@ export default function Home() {
             <div className="orb orb-two"></div>
             <div className="grid-lines"></div>
             <div className="art-label label-top">BUILD / REFINE / LAUNCH</div>
-            <img className="art-logo" src="/assets/llywellyn-labs.svg" alt="" />
+            <img className="art-logo" src="/favicon.svg" alt="" />
             <div className="art-label label-bottom">EST. 2024 — LLYWELLYN LABS</div>
           </div>
         </section>
