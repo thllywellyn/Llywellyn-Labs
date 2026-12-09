@@ -1,15 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteName } from "../site-config";
 
 export const metadata: Metadata = {
   title: "Privacy Policy & Terms — Llywellyn Labs",
+  alternates: {
+    canonical: "/terms",
+  },
+  openGraph: {
+    title: "Privacy Policy & Terms — Llywellyn Labs",
+    url: "/terms",
+    siteName,
+    locale: "en_IN",
+    type: "website",
+  },
 };
 
 export default function TermsPage() {
   return (
     <div className="terms-page">
       <header className="topbar wrap">
-        <Link href="/" aria-label="Llywellyn Labs home"><img src="/logo.png" alt="Llywellyn Labs" /></Link>
+        <Link href="/" aria-label="Llywellyn Labs home"><img src="/logo.png" alt="Llywellyn Labs" draggable={false} /></Link>
         <Link className="back" href="/">Back to home <i className="bx bx-link-external icon-arrow" aria-hidden="true" /></Link>
       </header>
       <main>

@@ -9,6 +9,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "boxicons": "^2.1.4",
     "next": "latest",
     "react": "latest",
