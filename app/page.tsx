@@ -1,26 +1,42 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HomeEffects from "./HomeEffects";
-import { siteDescription, siteName } from "./site-config";
+import {
+  siteDescription,
+  siteDefaultTitle,
+  siteName,
+  siteTagline,
+} from "./site-config";
 
 export const metadata: Metadata = {
-  title: `${siteName} — Digital, clearly done.`,
+  title: {
+    absolute: siteDefaultTitle,
+  },
   description: siteDescription,
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: `${siteName} — Digital, clearly done.`,
+    title: siteDefaultTitle,
     description: siteDescription,
     url: "/",
     siteName,
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${siteName} — ${siteTagline}`,
+      },
+    ],
   },
   twitter: {
-    card: "summary",
-    title: `${siteName} — Digital, clearly done.`,
+    card: "summary_large_image",
+    title: siteDefaultTitle,
     description: siteDescription,
+    images: ["/og-image.jpg"],
   },
 };
 

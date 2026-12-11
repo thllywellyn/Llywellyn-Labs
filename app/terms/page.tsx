@@ -1,18 +1,37 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { siteName } from "../site-config";
+import { siteName, siteTagline } from "../site-config";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy & Terms — Llywellyn Labs",
+  title: "Privacy Policy & Terms",
+  description:
+    "Read Llywellyn Labs privacy, terms of use, refund and freelance project policies.",
   alternates: {
     canonical: "/terms",
   },
   openGraph: {
-    title: "Privacy Policy & Terms — Llywellyn Labs",
+    title: "Privacy Policy & Terms | Llywellyn Labs",
+    description:
+      "Privacy, terms of use, refund and freelance project policies for Llywellyn Labs.",
     url: "/terms",
     siteName,
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${siteName} — ${siteTagline}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy & Terms | Llywellyn Labs",
+    description:
+      "Privacy, terms of use, refund and freelance project policies for Llywellyn Labs.",
+    images: ["/og-image.jpg"],
   },
 };
 
